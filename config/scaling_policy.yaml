@@ -1,0 +1,12 @@
+service_name: k8s-autoscaler-predictor
+target_arch: arm64
+acceptance_gates:
+  min_oom_recall: 0.82
+  max_false_positive_rate: 0.12
+  max_p95_latency_ms: 4.5
+  max_artifact_size_mb: 45.0
+  max_ci_runtime_seconds: 480
+model_config:
+  active_model_path: models/baseline_x86.mlmodel
+  risk_threshold: 0.65
+  cooldown_seconds: 120
