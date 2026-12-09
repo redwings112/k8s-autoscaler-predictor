@@ -1,0 +1,3 @@
+# ci-logs/run-4418-recall-drop.log
+[2026-11-22T09:04:11Z] STEP eval-arm64-oom: evaluating active model on nov_arm64_eval.csv
+[2026-11-22T09:04:15Z] WARN critical OOM spike recall=0.61 (below min_oom_recall=0.82); false_positive_rate=0.16 (above max_false_positive_rate=0.12)
